@@ -1,0 +1,25 @@
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db
+
+# Local and generated outputs
+results/*
+!results/.gitkeep
+
+# Study data are intentionally not committed by default.
+data/qiime2_export/feature_table/*
+data/qiime2_export/taxonomy/*
+data/qiime2_export/tree/*
+data/qiime2_export/metadata/*
+!data/qiime2_export/feature_table/.gitkeep
+!data/qiime2_export/taxonomy/.gitkeep
+!data/qiime2_export/tree/.gitkeep
+!data/qiime2_export/metadata/.gitkeep
+
+# R package/build artifacts
+*.tar.gz
+*.Rcheck/
+renv/library/
+renv/staging/

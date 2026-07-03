@@ -1,0 +1,7 @@
+Package: DiseaseControl16S
+Type: Project
+Title: Disease vs Control 16S Analysis Pipeline
+Version: 0.1.0
+Description: Generic 16S rRNA disease-vs-control analysis workflow using QIIME2 exports and R.
+License: MIT
+Encoding: UTF-8
